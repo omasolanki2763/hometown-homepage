@@ -1,0 +1,102 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+body {
+    margin:0px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight:bold;
+}
+#hero {
+    background-image:url("images/gujarat_main.jpg");
+    background-size:cover;
+    min-height:600px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color:#FFFFFF;
+}
+
+#hero-title {
+    background-color: #1D3557;
+    border-radius:8px;
+    padding: 2px 10px;
+}
+
+#hero-content {
+    width: 60%;
+    text-align: center;
+    background-color: #457B9D;
+    padding: 5px;
+}
+#activity-title {
+    display:block;
+    text-align:center;
+    margin-bottom: 100px;
+}
+
+.activities-full { 
+    display:flex;
+    justify-content:space-around;
+}
+.activity-body {
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    width:200px;
+    text-align:center;
+
+}
+.img-activity {
+    width:100px;
+    height:100px;
+    border-radius:50px;
+    box-shadow:2px 2px 5px black;
+}
+
+.name-act {
+    margin-bottom : 0px;
+}
+
+.des-act {
+    font-weight: lighter;
+    width:180px;
+    margin-top: 10px;
+}
+#footer {
+    width: 400px;
+    display:flex;
+    /* justify-content:space-between; */
+    /* align-content:center; */
+    margin: 50px auto;
+    background-color: #A8DADC;
+    border-bottom: 6px solid black;
+    border-radius: 10px;
+    color: #1D3557;
+    font-weight:lighter;
+    padding: 4px;
+    box-shadow: 3px 3px 10px black;
+
+}
+#img-guide {
+    width:150px;
+    margin: 20px 10px;
+}
+#guide-info {
+    text-align: center;
+}
+.italic {
+    font-style:italic;
+}
+
+#middle {
+    background-color:#F1FAEE;
+    /* border:5px solid black; */
+    padding: 5px;
+}
